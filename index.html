@@ -13,21 +13,40 @@
 			color: #FFFFFF;
 		}
 		nav {
-			display: flex;
-			justify-content: center;
-		}
-		.nav-bar {
-			display: flex;
-			list-style: none;
-		}
-		nav li {
-			padding-left: 5px;
-			padding-right: 5px;
-			border-right: 1px solid black;
-		}
-		nav li:last-child {
-			border-right: none;
-		}
+				position: fixed;
+				top: 0;
+				left: 0;
+				width: 100%;
+				background-color: #111;
+				z-index: 1000;
+				box-shadow: 0 2px 5px rgba(0,0,0,0.7);
+			}
+
+			.nav-bar {
+				display: flex;
+				justify-content: center;
+				list-style: none;
+				margin: 0;
+				padding: 15px 0;
+			}
+
+			.nav-bar li {
+				margin: 0 15px;
+			}
+
+			.nav-bar li a {
+				text-decoration: none;
+				color: #fff;
+				font-weight: bold;
+				padding: 5px 10px;
+				transition: 0.3s;
+			}
+
+			.nav-bar li a:hover {
+				background-color: #fff;
+				color: #000;
+				border-radius: 5px;
+			}
 
 		h1 {
 			text-align: center;		
@@ -69,7 +88,7 @@
 
 	</style>
 </head>
-<body>
+<body><br><br>
 	<header>
 		<h1>Smart Drive Automotive</h1>
 		<nav>
@@ -94,13 +113,15 @@
 			though this term refers specifically to self-driving cars operated for a ridesharing company. Self-driving 
 			cars are responsible for all driving activities, such as perceiving the environment, monitoring important 
 			systems, and controlling the vehicle, which includes navigating from origin to destination.</p>
-			<iframe width="560" height="315" src="https://www.youtube.com/embed/HS1wV9NMLr8?si=sSK1peojHe3Zurq6" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><p class="discover">Discover the latest AI innovation in smart vehicles and how future of driving safety and automation.</p>
-			<a href="#A">Start Exploring</a>
+			<iframe width="560" height="315" src="https://www.youtube.com/embed/HS1wV9NMLr8?si=sSK1peojHe3Zurq6" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+			<p>Source: <a href="https://youtu.be/HS1wV9NMLr8?si=bM__iSiVXQ0KwE5Q">NVIDIA</a></p>
+			<p class="discover">Discover the latest AI innovation in smart vehicles and how future of driving safety and automation.</p>
+		<a href="#A">Start Exploring</a>
 		</section>
 		<section id="A">
-			<h1>Trend Analysis</h1>
+
 			<img class="img2" src="images/AI_Drive_Reasoning-002-PRABHAVATHI-K-1.png" alt="AI_Drive_Reasoning-002-PRABHAVATHI-K-1" />
-			<p>
+			<h1>Trend Analysis</h1>
 				<ol>
 					<li><h3>Sensor Technologies:</h3>
 						<ul>
@@ -132,11 +153,11 @@
 						</ul>
 					</li>
 				</ol>
-			</p>
 		</section>
 		<section id="B">
-			<h1>Benefits and Opportunities</h1>
+
 				<img class="img3" src="images/Everything-about-self-driving-cars.jpg" alt="Everything-about-self-driving-cars" />
+				<h1>Benefits and Opportunities</h1>
 				<ol>
 					<li><h3>Safety Improvements:</h3>
 						<ul class="list3">
@@ -170,6 +191,8 @@
 
 		</section>
 		<section id="C">
+
+			<img class="img2" src="images/5950.jpeg" alt="5950" />
 			<h1>Challenges and Risks</h1>
 			<ol>
 				<li><h3>Technical Challenges:</h3>
@@ -203,31 +226,39 @@
 			</ol>
 		</section>
 		<section id="D">
+
+			<img class="img3" src="images/nvidia-drive-px-illustration.jpg" alt="nvidia-drive-px-illustration" />
 			<h1>Case Studies</h1>
 			<ol>
 				<li><h3>Tesla Autopilot:</h3>
-					<ul>
+					<ul class="list3">
 						<li>Uses cameras + neural networks</li>
 						<li>OTA software updates</li>
 						<li>Known challenges & improvements</li>
 					</ul>
 				</li>
 				<li><h3>Waymo:</h3>
-					<ul>
+					<ul class="list3">
 						<li>LIDAR-first approach</li>
 						<li>Fully autonomous robo-taxi pilots</li>
 						<li>Safety records & testing mileage</li>
 					</ul>
 				</li>
 				<li><h3>Nvidia Drive:</h3>
-					<ul>
+					<ul class="list3">
 						<li>Hardware + AI software ecosystem</li>
 						<li>Used by Mercedes, Volvo, Hyundai</li>
 					</ul>
 				</li>
+				<li><h3>Nissan ProPilot:</h3>
+					<ul class="list3">
+						<li>Lane-centering & traffic assist</li>
+						<li>Affordable mass-market AI</li>
+					</ul>
+				</li>
 			</ol>
 		</section>
-		<section id="E">
+		<section id="E"><br/>
 			<h1>Recommendations</h1>
 			<ol>					
 				<li><h3>Technology Recommendations:</h3>
@@ -276,7 +307,7 @@
 	</main>
 
 	<footer>
-		<p>&copy <em><strong>Elfadel Eysa / 000979157</strong></em></p>
+		<p><em><strong>Elfadel Eysa / 000979157</strong></em></p>
 		<p>Email: <a href="mailto:elfadel.eysa@mohawkcollege.ca">elfadel.eysa@mohawkcollege.ca</a> Phone: 
 		<a href="tel:9055551234">905-555-1234 </a></p>
 	</footer>
